@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --manavix-orange: #FF6A00;
+}
+
+html, body, #root {
+  scroll-behavior: smooth;
+  height: 100%;
+  margin: 0;      /* 👈 ensure no default margin */
+  padding: 0;     /* 👈 ensure no default padding */
+}
+
+body {
+  font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(180deg, #fff 0%, #fffaf6 100%);
+  color: #0f172a;
+}
