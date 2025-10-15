@@ -80,6 +80,22 @@ export default function About() {
             <li>Commit to Excellence and Integrity: Uphold the highest standards of professionalism, integrity, and customer satisfaction in all our services, building lasting relationships based on trust and reliability.</li>
           </ul>
         </motion.div>
+        {/* Download Button */}
+        <motion.div
+          className="mt-12 flex justify-center"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
+          <a
+            href="/manavix-company-profile.pdf"
+            download
+            className="px-8 py-3 bg-orange-600 text-white font-semibold rounded-lg shadow hover:bg-orange-700 transition"
+          >
+            Download Company Profile
+          </a>
+        </motion.div>  
       </div>
     </section>
   )
