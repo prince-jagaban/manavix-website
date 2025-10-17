@@ -11,7 +11,7 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    const phoneNumber = "2348001234567" 
+    const phoneNumber = "2347030105373" 
     const text = `Hello, my name is ${formData.name}. My email is ${formData.email}. Message: ${formData.message}`
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(text)}`
     window.open(whatsappUrl, "_blank")
@@ -75,7 +75,7 @@ export default function Contact() {
 
             {/* WhatsApp Quick Button */}
             <a
-              href="https://wa.me/2348001234567"
+              href="https://wa.me/2347030105373"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 mt-4 bg-orange-500 text-white px-4 py-2 rounded-lg shadow hover:bg-orange-600 transition"

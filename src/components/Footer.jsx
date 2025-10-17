@@ -39,7 +39,7 @@ export default function Footer() {
             </li>
             <li className="flex items-center gap-3">
               <Phone size={18} className="text-manavix-500" />
-              <span>+234 800 123 4567</span>
+              <span>+234 703 010 5373</span>
             </li>
             <li className="flex items-center gap-3">
               <Mail size={18} className="text-manavix-500" />
@@ -62,7 +62,17 @@ export default function Footer() {
 
       {/* Bottom Bar */}
       <div className="border-t border-gray-700 text-center py-4 text-sm text-gray-400">
-        © {new Date().getFullYear()} Manavix Multiventure Nigeria Limited. All Rights Reserved.
+        © {new Date().getFullYear()} Manavix Multiventure Nigeria Limited. All Rights Reserved. <br />
+        Developed by{" "}
+        <a
+        href="https://github.com/prince-jagaban"
+        target="_blank"
+        rel="noopoener noreferrer"
+        className="text-orange-500 hover-[#017a50] font-medium transition-colors" 
+        >
+          Usman Habib
+        </a>
+
       </div>
     </footer>
   )

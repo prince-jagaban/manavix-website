@@ -3,7 +3,7 @@ import { motion } from "framer-motion"
 // Import team images from src/assets/team
 import directorOpsImg from "../assets/team/director-ops.jpg"
 import directorTechImg from "../assets/team/director-tech.jpg"
-import gmTechImg from "../assets/team/director-ops.jpg"
+import gmTechImg from "../assets/team/general-manager.jpg"
 
 const team = [
   { name: "OLUMIDE OLUWOLE", role: "Director Operations", image: directorOpsImg },
